@@ -76,7 +76,7 @@ After that, I had the pleasure of experementing with the layout. I quickly reali
 
 The final result!
 
-![Result!]()
+![Result!](img/result.png)
 
 This was my first attempt, and I didn't expect to enjoy it that much. I am already thinking about building the next one... speaking about that. 
 
